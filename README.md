@@ -3,10 +3,6 @@
   <p> ChampSim is a trace-based simulator for a microarchitecture study. You can sign up to the public mailing list by sending an empty mail to champsim+subscribe@googlegroups.com. If you have questions about how to use ChampSim, you can often receive a quicker response on the mailing list. Please reserve GitHub Issues for bugs. <p>
 </p>
 
-# Clone ChampSim repository
-```
-git clone https://github.com/ChampSim/ChampSim.git
-```
 # Cache Miss Reduction Project
 
 ## Objective
@@ -64,14 +60,6 @@ Sets are classified as Very Hot, Hot, Very Cold, and Cold based on access and ev
 
 - Here , We have Some Potential sets that Need to be checked while remapping
 
-  
-## Team Members
-
-| Name                     | Entry Number |
-|--------------------------| -------------|
-| [Prashant Kumar](https://github.com/Prashant370)            | 2022CSB1202  |
-| [Pranav Dipesh Bhole](https://github.com/pranavbhole123) | 2022CSB1103  |
-| [Kartikey Sahu](https://github.com/kartikeysahu987)          | 2022CSB1087  |
 
 
 ## Traces 
